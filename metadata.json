@@ -1,0 +1,5 @@
+{
+  "name": "Taktikktavle",
+  "description": "En interaktiv taktikk-tavle for ulike ballspill. Tegn streker, plasser spillere og baller, og organiser dine taktiske planer i et moderne grensesnitt.",
+  "requestFramePermissions": []
+}
